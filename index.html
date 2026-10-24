@@ -158,6 +158,7 @@ a{color:#81096b}a:hover{color:#b851a5}
 <ul style="margin: 0; padding-left: 18px; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
 <li>Daily-goal ring and a month calendar of your progress</li>
 <li>Writing-session timer with 15/30/60-minute presets</li>
+<li>Stats table for every note, plus a live note-stats popup</li>
 <li>Word or character counts right in the file explorer</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 12px; font-family: &quot;DejaVu Sans Mono&quot;, ui-monospace, monospace; font-size: 13px">
@@ -241,13 +242,15 @@ a{color:#81096b}a:hover{color:#b851a5}
 <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
 <div style="font-family: &quot;DejaVu Sans Mono&quot;, ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #81096b">02 — goals and stats</div>
 <h3 style="margin: 0; font-family: Lora, Georgia, serif; font-weight: 500; font-size: 34px; line-height: 1.15; color: #81096b">Keep a steady writing habit.</h3>
-<p style="margin: 0; font-size: 17px">Choose a story folder, a daily goal in words or characters, and the days you write. Weekly and monthly targets are worked out for you. Your history lives in a file inside your vault, so it travels with it.</p>
+<p style="margin: 0; font-size: 17px">Choose a story folder, a daily goal in words or characters, and the days you write. Weekly and monthly targets are worked out for you. Your history lives in a file inside your vault, so it survives a reinstall and travels with it. Only genuinely new writing counts: cutting old material never lowers today's total.</p>
 <ul style="margin: 0; padding-left: 18px; font-size: 15px; display: flex; flex-direction: column; gap: 8px">
 <li><strong style="font-weight: 500; color: #1f1c19">Writing-goal widget</strong> — a ring for today's progress, a week and month summary, and a calendar that colors each day by whether you met your goal.</li>
-<li><strong style="font-weight: 500; color: #1f1c19">Goals and Stats tab</strong> — week, month, rolling 7- and 30-day and yearly totals with daily averages.</li>
-<li><strong style="font-weight: 500; color: #1f1c19">Writing session</strong> — a simple countdown timer with 15, 30 and 60-minute presets that survives closing Obsidian.</li>
-<li><strong style="font-weight: 500; color: #1f1c19">File-explorer counts</strong> — word or character counts next to every note and folder, updating as you write.</li>
-<li><strong style="font-weight: 500; color: #1f1c19">A small celebration</strong> — a toast and a burst of confetti the moment you reach the daily goal.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">Goals and Stats tab</strong> — week, month, rolling 7- and 30-day and yearly totals with daily averages, beside a calendar you can expand to the whole year.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">Story stats</strong> — a table of every note grouped by folder, with words, read time, syllables, sentences, paragraphs, pages and an optional target with a progress ring.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">Note stats popup</strong> — a button in the note's header opens detailed stats for just that note, updating as you type.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">Writing session</strong> — a simple countdown timer with 15, 30 and 60-minute presets or a custom length, that survives closing Obsidian.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">File-explorer counts</strong> — word or character counts next to every note and folder, updating as you write. Exclude any notes or folders you like.</li>
+<li><strong style="font-weight: 500; color: #1f1c19">A small celebration</strong> — a toast, a burst of confetti and a status-bar light the moment you reach the daily goal.</li>
 </ul>
 <a href="https://github.com/aescanes/scribe-of-lagash-goals-stats" style="font-family: &quot;DejaVu Sans Mono&quot;, ui-monospace, monospace; font-size: 13px; padding: 12px 0">Full documentation on GitHub →</a>
 </div>
@@ -267,6 +270,18 @@ a{color:#81096b}a:hover{color:#b851a5}
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
 <div style="height: 200px; border: 1px solid #e6d3df; border-radius: 8px; overflow: hidden; background: #f3e8ee; display: flex; align-items: center; justify-content: center"><button type="button" data-full="img/goals-story-count.webp" aria-label="Enlarge image: Word counts in the file explorer" style="display: block; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in"><img src="img/goals-story-count.webp" alt="Word counts in the file explorer" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; display: block"></button></div>
 <figcaption style="font-size: 14px; line-height: 1.5"><strong style="font-weight: 500; color: #1f1c19">Story counts</strong> — totals per note and folder.</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="height: 200px; border: 1px solid #e6d3df; border-radius: 8px; overflow: hidden; background: #f3e8ee; display: flex; align-items: center; justify-content: center"><button type="button" data-full="img/goals-history-expanded.webp" aria-label="Enlarge image: Writing goal history with the calendar expanded to the whole year" style="display: block; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in"><img src="img/goals-history-expanded.webp" alt="Writing goal history with the calendar expanded to the whole year" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block"></button></div>
+<figcaption style="font-size: 14px; line-height: 1.5"><strong style="font-weight: 500; color: #1f1c19">Year view</strong> — the whole year in one calendar.</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="height: 200px; border: 1px solid #e6d3df; border-radius: 8px; overflow: hidden; background: #f3e8ee; display: flex; align-items: center; justify-content: center"><button type="button" data-full="img/goals-story-stats.webp" aria-label="Enlarge image: Story stats table with per-note words, read time and targets" style="display: block; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in"><img src="img/goals-story-stats.webp" alt="Story stats table with per-note words, read time and targets" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block"></button></div>
+<figcaption style="font-size: 14px; line-height: 1.5"><strong style="font-weight: 500; color: #1f1c19">Story stats</strong> — every note, folder by folder.</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="height: 200px; border: 1px solid #e6d3df; border-radius: 8px; overflow: hidden; background: #f3e8ee; display: flex; align-items: center; justify-content: center"><button type="button" data-full="img/goals-note-stats-popup.webp" aria-label="Enlarge image: Note stats popup with word count, read time and averages" style="display: block; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in"><img src="img/goals-note-stats-popup.webp" alt="Note stats popup with word count, read time and averages" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block"></button></div>
+<figcaption style="font-size: 14px; line-height: 1.5"><strong style="font-weight: 500; color: #1f1c19">Note stats</strong> — details for the note you are in.</figcaption>
 </figure>
 </div>
 </article>
