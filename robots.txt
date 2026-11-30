@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aescanes.github.io/scribe-of-lagash-website/sitemap.xml
