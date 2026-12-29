@@ -22,7 +22,8 @@ Each plugin works on its own; they are designed to complement each other. Requir
 ├── img/           # Screenshots (.webp) shown in the feature sections
 │   ├── vis-*.webp     # Visualization
 │   ├── goals-*.webp   # Goals and Stats
-│   └── focus-*.webp   # Focus
+│   ├── focus-*.webp   # Focus
+│   └── demo-vault.webp  # Demo vault
 └── .nojekyll      # Tells GitHub Pages to serve files as-is (no Jekyll processing)
 ```
 
