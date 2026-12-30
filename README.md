@@ -19,7 +19,8 @@ Each plugin works on its own; they are designed to complement each other. Requir
 ```
 .
 ├── index.html     # The whole site: markup, inline styles and a small lightbox script
-├── img/           # Screenshots (.webp) shown in the feature sections
+├── img/           # Demos (.gif) and screenshots (.webp) shown in the feature sections
+│   ├── *-demo.gif     # Main animated demo of each plugin
 │   ├── vis-*.webp     # Visualization
 │   ├── goals-*.webp   # Goals and Stats
 │   ├── focus-*.webp   # Focus
